@@ -1,7 +1,6 @@
 ### Hi, I'm Gonçalo 
 
-Engineer moving into machine learning. Background in civil and industrial
-engineering; currently finishing an MSc with a thesis on applied AI.
+Engineer moving into machine learning. Background in civil; currently finishing an MSc on Industrial Management and Engineering with a thesis on applied AI for report automation in a major hospital.
 
 I learn by building things from the source papers — implementing architectures
 from scratch, then running my own experiments and ablations to understand *why*
@@ -13,4 +12,4 @@ they work, not just *that* they do.
 
 **Currently looking for ML / research engineering roles.**
 
-📫 [LinkedIn](www.linkedin.com/in/gonçalo-silva-578511212) ·
+📫 [LinkedIn](https://www.linkedin.com/in/gonçalo-silva-578511212)
