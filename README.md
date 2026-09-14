@@ -10,6 +10,5 @@ they work, not just *that* they do.
 - **[I-JEPA from scratch](https://github.com/Goncalosilva98/I-JEPA_From_Scratch)** — self-supervised representation learning built from the I-JEPA and ViT papers. Includes a collapse ablation and a linear-probe evaluation (+27 pts over a random-init baseline).
 - **[Transformer from scratch](https://github.com/Goncalosilva98/transformer-from-scratch)** — the full Transformer from *Attention Is All You Need*, with GPT/BERT variants and a character-vs-BPE tokenization experiment.
 
-**Currently looking for ML / research engineering roles.**
 
 📫 [LinkedIn](https://www.linkedin.com/in/gonçalo-silva-578511212)
